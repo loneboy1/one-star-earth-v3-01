@@ -63,6 +63,7 @@ function score(opener: Part, complaint: Complaint, punchline: Punchline, line: s
   if (/\d/.test(complaint.text)) s += 3; // a concrete number beats a vague grumble
   if (line.length <= 120) s += 2; // tight wording, nothing wasted
   if (punchline.fits.includes(complaint.id)) s += 6; // punchline belongs to its complaint
+  else s -= 4; // a punchline answering a different complaint weakens the line
   return s;
 }
 
