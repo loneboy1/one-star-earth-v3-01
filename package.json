@@ -1,0 +1,1 @@
+{"name":"one-star-earth-v3-01","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
